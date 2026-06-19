@@ -1,0 +1,20 @@
+.contact-hero {
+  padding-block: var(--space-2xl);
+  background: linear-gradient(
+    to bottom,
+    var(--color-secondary),
+    var(--color-background)
+  );
+  text-align: center;
+}
+
+.contact-hero__title {
+  margin-bottom: var(--space-sm);
+}
+
+.contact-hero__subtitle {
+  font-size: 1.0625rem;
+  max-width: 600px;
+  margin-inline: auto;
+  line-height: 1.7;
+}

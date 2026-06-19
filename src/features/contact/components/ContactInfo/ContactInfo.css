@@ -1,0 +1,66 @@
+.contact-info__title {
+  font-size: 1.75rem;
+  margin-bottom: var(--space-lg);
+}
+
+.contact-info__item {
+  display: flex;
+  gap: var(--space-md);
+  margin-bottom: var(--space-lg);
+}
+
+.contact-info__icon {
+  font-size: 1.5rem;
+  flex-shrink: 0;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--color-secondary);
+  border-radius: var(--radius-sm);
+}
+
+.contact-info__label {
+  font-family: var(--font-body);
+  font-size: 0.8125rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--color-primary);
+  margin-bottom: var(--space-xs);
+}
+
+.contact-info__value {
+  font-style: normal;
+  font-size: 1rem;
+  color: var(--color-text);
+  line-height: 1.6;
+  transition: var(--transition);
+}
+
+a.contact-info__value:hover {
+  color: var(--color-primary);
+}
+
+.contact-info__hours {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xs);
+}
+
+.contact-info__hours li {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--space-md);
+  font-size: 0.9375rem;
+}
+
+.contact-info__days {
+  color: var(--color-text);
+  font-weight: 500;
+}
+
+.contact-info__time {
+  color: var(--color-text-light);
+}
